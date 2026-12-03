@@ -4,6 +4,7 @@
 ## Author: Skeide
 ## Version: 1.2
 ## Category: Tooltip
+## X-Curse-Project-ID: 1519584
 ## IconTexture: Interface\AddOns\MaxStackTooltip\icon
 
 
