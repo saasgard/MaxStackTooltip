@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 - 2026-12-05
+
+### Changed
+- Loads on the Midnight 12.2.0 PTR (Interface 120200).
+
 ## 1.2 - 2026-12-04
 
 ### Changed

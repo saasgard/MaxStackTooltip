@@ -1,8 +1,8 @@
-## Interface: 120107, 16001
+## Interface: 120107, 120200, 16001
 ## Title: Max Stack Tooltip
 ## Notes: Shows max stack size in item tooltips
 ## Author: Skeide
-## Version: 1.2
+## Version: 1.2.1
 ## Category: Tooltip
 ## X-Curse-Project-ID: 1519584
 ## IconTexture: Interface\AddOns\MaxStackTooltip\icon
